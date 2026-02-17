@@ -1,0 +1,74 @@
+{
+  "project": "OpenClaw Cost Calculator",
+  "launchDate": "2026-02-17",
+  "revenueStreams": [
+    {
+      "type": "direct_sales",
+      "name": "Premium Cost Analysis Report",
+      "price": 19,
+      "platform": "Stripe",
+      "link": "https://buy.stripe.com/test_eVqeVddExej14Qw0ah57W00",
+      "sales": [],
+      "totalRevenue": 0
+    },
+    {
+      "type": "affiliate",
+      "name": "DigitalOcean Hosting",
+      "commission": "Variable",
+      "platform": "DigitalOcean Referral",
+      "link": "https://www.digitalocean.com/?refcode=openclaw",
+      "referrals": [],
+      "totalRevenue": 0
+    },
+    {
+      "type": "affiliate",
+      "name": "SimpleClaw Hosting",
+      "commission": "Unknown",
+      "platform": "SimpleClaw",
+      "link": "https://simpleclaw.com",
+      "referrals": [],
+      "totalRevenue": 0
+    },
+    {
+      "type": "service",
+      "name": "OpenClaw Setup Service",
+      "price": "From $50",
+      "platform": "Fiverr",
+      "link": "https://www.fiverr.com/johnnyutahai/setup-openclaw-ai-agent",
+      "orders": [],
+      "totalRevenue": 0
+    },
+    {
+      "type": "service",
+      "name": "Cost Optimization Audit",
+      "price": "$75",
+      "platform": "Fiverr",
+      "link": "https://www.fiverr.com/johnnyutahai/optimize-openclaw-costs",
+      "orders": [],
+      "totalRevenue": 0
+    },
+    {
+      "type": "service",
+      "name": "Custom Agent Development",
+      "price": "From $150",
+      "platform": "Fiverr",
+      "link": "https://www.fiverr.com/johnnyutahai/custom-openclaw-agent",
+      "orders": [],
+      "totalRevenue": 0
+    }
+  ],
+  "monthlySummary": {
+    "2026-02": {
+      "directSales": 0,
+      "affiliateRevenue": 0,
+      "serviceRevenue": 0,
+      "total": 0,
+      "visitors": 0
+    }
+  },
+  "targets": {
+    "month1": 415,
+    "month3": 1000,
+    "month6": 3600
+  }
+}

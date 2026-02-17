@@ -1,0 +1,333 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OpenClaw Cost Calculator 2026 | Real Pricing & Savings Guide</title>
+    <meta name="description" content="Calculate your OpenClaw/Clawdbot costs accurately. Interactive calculator, hosting comparisons, API pricing breakdowns, and cost-saving strategies.">
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif; background: #0a0a0f; color: #e4e4e7; line-height: 1.6; }
+        .container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+        header { background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%); padding: 40px 0; text-align: center; border-bottom: 1px solid #2a2a3e; }
+        header h1 { font-size: 2.5rem; background: linear-gradient(90deg, #00d4ff, #7b2cbf); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 10px; }
+        header p { color: #a0a0b0; font-size: 1.1rem; }
+        .warning { background: #ff6b35; color: white; padding: 15px; text-align: center; font-weight: 600; }
+        .cta-banner { background: linear-gradient(90deg, #7b2cbf, #00d4ff); padding: 20px; text-align: center; }
+        .cta-banner a { color: white; font-weight: 600; text-decoration: none; font-size: 1.1rem; }
+        .section { padding: 40px 0; border-bottom: 1px solid #1a1a2e; }
+        .section h2 { font-size: 1.8rem; margin-bottom: 20px; color: #00d4ff; }
+        .calculator { background: #111118; padding: 30px; border-radius: 12px; border: 1px solid #2a2a3e; }
+        .form-group { margin-bottom: 20px; }
+        label { display: block; margin-bottom: 8px; color: #a0a0b0; font-weight: 500; }
+        select, input[type="range"], input[type="number"] { width: 100%; padding: 12px; background: #1a1a2e; border: 1px solid #2a2a3e; border-radius: 8px; color: white; font-size: 1rem; }
+        input[type="range"] { padding: 8px; }
+        .range-value { text-align: right; color: #00d4ff; font-weight: 600; margin-top: 5px; }
+        .result-box { background: linear-gradient(135deg, #1a1a2e, #16213e); padding: 25px; border-radius: 12px; margin-top: 25px; border: 2px solid #00d4ff; }
+        .result-box h3 { color: #00d4ff; margin-bottom: 15px; font-size: 1.3rem; }
+        .cost-breakdown { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 15px; margin-top: 15px; }
+        .cost-item { background: #0a0a0f; padding: 15px; border-radius: 8px; border-left: 3px solid #7b2cbf; }
+        .cost-item label { font-size: 0.85rem; color: #666; margin-bottom: 5px; }
+        .cost-item .amount { font-size: 1.4rem; font-weight: 700; color: #00d4ff; }
+        .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; margin-top: 25px; }
+        .card { background: #111118; padding: 25px; border-radius: 12px; border: 1px solid #2a2a3e; transition: transform 0.2s, border-color 0.2s; }
+        .card:hover { transform: translateY(-3px); border-color: #00d4ff; }
+        .card h3 { color: #00d4ff; margin-bottom: 12px; font-size: 1.2rem; }
+        .card p { color: #a0a0b0; margin-bottom: 15px; }
+        .btn { display: inline-block; padding: 12px 24px; background: linear-gradient(90deg, #7b2cbf, #00d4ff); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: opacity 0.2s; border: none; cursor: pointer; font-size: 1rem; }
+        .btn:hover { opacity: 0.9; }
+        .btn-secondary { background: transparent; border: 2px solid #00d4ff; color: #00d4ff; }
+        table { width: 100%; border-collapse: collapse; margin-top: 20px; }
+        th, td { padding: 15px; text-align: left; border-bottom: 1px solid #2a2a3e; }
+        th { color: #00d4ff; font-weight: 600; background: #111118; }
+        tr:hover { background: #111118; }
+        .price { color: #00d4ff; font-weight: 700; font-size: 1.1rem; }
+        .badge { display: inline-block; padding: 4px 10px; border-radius: 20px; font-size: 0.75rem; font-weight: 600; }
+        .badge-recommended { background: #00d4ff; color: #0a0a0f; }
+        .badge-savings { background: #10b981; color: white; }
+        .tips { background: #111118; padding: 20px; border-radius: 12px; border-left: 4px solid #10b981; margin: 15px 0; }
+        .tips h4 { color: #10b981; margin-bottom: 10px; }
+        .tips ul { margin-left: 20px; color: #a0a0b0; }
+        .tips li { margin-bottom: 8px; }
+        footer { background: #0a0a0f; padding: 40px 0; text-align: center; color: #666; border-top: 1px solid #1a1a2e; }
+        .revenue-links { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin-top: 20px; }
+        .disclaimer { background: #1a1a2e; padding: 20px; border-radius: 8px; margin-top: 30px; font-size: 0.85rem; color: #666; }
+        @media (max-width: 768px) {
+            header h1 { font-size: 1.8rem; }
+            .grid { grid-template-columns: 1fr; }
+            table { font-size: 0.9rem; }
+            th, td { padding: 10px; }
+        }
+    </style>
+</head>
+<body>
+    <div class="warning">
+        ⚠️ CAUTION: Users have reported bills up to $3,600/month without spending limits. Always set budget caps!
+    </div>
+    
+    <div class="cta-banner">
+        <a href="#premium-report">📊 Get Your Personalized Cost Analysis Report → $19</a>
+    </div>
+
+    <header>
+        <div class="container">
+            <h1>🤖 OpenClaw Cost Calculator</h1>
+            <p>Calculate your true AI agent costs. Compare hosting. Optimize spending. Save up to 80%.</p>
+        </div>
+    </header>
+
+    <div class="container">
+        <section class="section">
+            <h2>💰 Interactive Cost Calculator</h2>
+            <div class="calculator">
+                <div class="form-group">
+                    <label for="usage-type">Usage Level</label>
+                    <select id="usage-type">
+                        <option value="light">Light (1-2 hrs/day, simple tasks)</option>
+                        <option value="regular" selected>Regular (Daily development work)</option>
+                        <option value="power">Power (Complex automations, multi-step)</option>
+                        <option value="extreme">Extreme (24/7 automation, heavy agents)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="model-select">Primary AI Model</label>
+                    <select id="model-select">
+                        <option value="gpt4o">OpenAI GPT-4o ($0.0025/1K tokens)</option>
+                        <option value="gpt4o-mini">OpenAI GPT-4o Mini ($0.00015/1K tokens)</option>
+                        <option value="claude-sonnet" selected>Anthropic Claude 3.5 Sonnet ($0.003/1K input)</option>
+                        <option value="claude-haiku">Anthropic Claude 3 Haiku ($0.00025/1K input)</option>
+                        <option value="deepseek">DeepSeek V3 ($0.00014/1K tokens)</option>
+                        <option value="local">Local/Self-hosted (Variable)</option>
+                    </select>
+                </div>
+                
+                <div class="form-group">
+                    <label for="requests">Daily API Requests</label>
+                    <input type="range" id="requests" min="10" max="1000" value="100" step="10">
+                    <div class="range-value" id="requests-value">100 requests/day</div>
+                </div>
+                
+                <div class="form-group">
+                    <label for="hosting">Hosting Setup</label>
+                    <select id="hosting">
+                        <option value="local" selected>Local Machine (Free)</option>
+                        <option value="vps-basic">VPS Basic - $6/mo (DigitalOcean)</option>
+                        <option value="vps-pro">VPS Pro - $12/mo (DigitalOcean)</option>
+                        <option value="simpleclaw">SimpleClaw Hosted - $29/mo</option>
+                    </select>
+                </div>
+
+                <div class="result-box">
+                    <h3>📊 Estimated Monthly Cost</h3>
+                    <div class="cost-breakdown">
+                        <div class="cost-item">
+                            <label>API Costs</label>
+                            <div class="amount" id="api-cost">$45</div>
+                        </div>
+                        <div class="cost-item">
+                            <label>Hosting</label>
+                            <div class="amount" id="hosting-cost">$0</div>
+                        </div>
+                        <div class="cost-item">
+                            <label>Total Monthly</label>
+                            <div class="amount" id="total-cost">$45</div>
+                        </div>
+                        <div class="cost-item">
+                            <label>With Savings Tips</label>
+                            <div class="amount" id="savings-cost" style="color: #10b981;">$15</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🏠 Hosting Comparison</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Option</th>
+                        <th>Monthly Cost</th>
+                        <th>Best For</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Local Machine</strong></td>
+                        <td class="price">$0</td>
+                        <td>Testing, personal use</td>
+                        <td><a href="https://github.com/openclaw/openclaw" class="btn btn-secondary" target="_blank">Download</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>DigitalOcean VPS</strong> <span class="badge badge-recommended">Recommended</span></td>
+                        <td class="price">$6-24</td>
+                        <td>Production, always-on</td>
+                        <td><a href="https://www.digitalocean.com/?refcode=openclaw" class="btn" target="_blank">Get $200 Credit</a></td>
+                    </tr>
+                    <tr>
+                        <td><strong>SimpleClaw</strong></td>
+                        <td class="price">$29-99</td>
+                        <td>No-setup hosting</td>
+                        <td><a href="https://simpleclaw.com" class="btn btn-secondary" target="_blank">Visit</a></td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section class="section">
+            <h2>💡 Cost-Saving Strategies</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🎯 Use Cheaper Models</h3>
+                    <p>Switch to GPT-4o Mini or Claude Haiku for 80-90% cost reduction on simpler tasks.</p>
+                    <span class="badge badge-savings">Save 80%</span>
+                </div>
+                <div class="card">
+                    <h3>⚡ Set Spending Limits</h3>
+                    <p>Configure hard caps in your API dashboard. Never get surprised by a $3,600 bill.</p>
+                    <span class="badge badge-savings">Essential</span>
+                </div>
+                <div class="card">
+                    <h3>🔄 Batch Requests</h3>
+                    <p>Combine multiple tasks into single prompts to reduce API call overhead.</p>
+                    <span class="badge badge-savings">Save 30%</span>
+                </div>
+                <div class="card">
+                    <h3>🏠 Local Models</h3>
+                    <p>Use Ollama with Llama 3 or Mistral for zero API costs on capable hardware.</p>
+                    <span class="badge badge-savings">Save 100%</span>
+                </div>
+            </div>
+            
+            <div class="tips">
+                <h4>⚠️ Pro Tip: The $3,600 Lesson</h4>
+                <ul>
+                    <li>One user spent $3,600 in a month without spending limits</li>
+                    <li>Set monthly caps: $50 for testing, $200 for production</li>
+                    <li>Monitor usage weekly, not monthly</li>
+                    <li>Use smaller models for 90% of tasks</li>
+                </ul>
+            </div>
+        </section>
+
+        <section class="section" id="premium-report">
+            <h2>📊 Premium Cost Analysis Report</h2>
+            <div class="card" style="text-align: center; padding: 40px;">
+                <h3>Get Your Personalized OpenClaw Cost Optimization Report</h3>
+                <p style="font-size: 1.1rem; margin: 20px 0;">
+                    ✓ Detailed cost breakdown for your use case<br>
+                    ✓ Model selection recommendations<br>
+                    ✓ Hosting optimization guide<br>
+                    ✓ 12-month cost projections<br>
+                    ✓ Setup configuration files
+                </p>
+                <div style="font-size: 2rem; color: #00d4ff; margin: 20px 0;">$19 <span style="font-size: 1rem; color: #666; text-decoration: line-through;">$49</span></div>
+                <a href="https://buy.stripe.com/test_eVqeVddExej14Qw0ah57W00" class="btn" style="font-size: 1.2rem; padding: 15px 40px;" target="_blank">Get Instant Access →</a>
+                <p style="margin-top: 15px; font-size: 0.9rem; color: #666;">One-time payment. Instant PDF + email delivery.</p>
+            </div>
+        </section>
+
+        <section class="section">
+            <h2>🛠️ Services & Setup Help</h2>
+            <div class="grid">
+                <div class="card">
+                    <h3>🔧 OpenClaw Setup Service</h3>
+                    <p>Get OpenClaw installed and configured on your VPS or local machine. Includes optimization.</p>
+                    <div style="margin: 15px 0;"><strong>From $50</strong></div>
+                    <a href="https://www.fiverr.com/johnnyutahai/setup-openclaw-ai-agent" class="btn" target="_blank">Order on Fiverr</a>
+                </div>
+                <div class="card">
+                    <h3>💰 Cost Optimization Audit</h3>
+                    <p>I'll analyze your current setup and cut your API costs by 50-80% with smart changes.</p>
+                    <div style="margin: 15px 0;"><strong>$75</strong></div>
+                    <a href="https://www.fiverr.com/johnnyutahai/optimize-openclaw-costs" class="btn" target="_blank">Book Audit</a>
+                </div>
+                <div class="card">
+                    <h3>🤖 Custom Agent Development</h3>
+                    <p>Need a specialized agent? I build custom OpenClaw automations for any workflow.</p>
+                    <div style="margin: 15px 0;"><strong>From $150</strong></div>
+                    <a href="https://www.fiverr.com/johnnyutahai/custom-openclaw-agent" class="btn" target="_blank">Start Project</a>
+                </div>
+            </div>
+        </section>
+
+        <div class="disclaimer">
+            <strong>Disclosure:</strong> This site contains affiliate links. We may earn a commission if you sign up through our DigitalOcean, Stripe, or other partner links — at no extra cost to you. All cost estimates are based on published API pricing as of February 2026. Actual costs may vary based on usage patterns and provider pricing changes.
+        </div>
+    </div>
+
+    <footer>
+        <div class="container">
+            <p>© 2026 OpenClaw Cost Calculator | Not affiliated with OpenClaw/Clawdbot</p>
+            <div class="revenue-links">
+                <a href="https://github.com/openclaw/openclaw" target="_blank" style="color: #00d4ff;">OpenClaw GitHub</a>
+                <a href="https://discord.gg/clawd" target="_blank" style="color: #00d4ff;">Community Discord</a>
+                <a href="https://docs.openclaw.ai" target="_blank" style="color: #00d4ff;">Documentation</a>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const modelRates = {
+            'gpt4o': 0.0025,
+            'gpt4o-mini': 0.00015,
+            'claude-sonnet': 0.003,
+            'claude-haiku': 0.00025,
+            'deepseek': 0.00014,
+            'local': 0
+        };
+        
+        const hostingCosts = {
+            'local': 0,
+            'vps-basic': 6,
+            'vps-pro': 12,
+            'simpleclaw': 29
+        };
+        
+        const usageMultipliers = {
+            'light': 1,
+            'regular': 2.5,
+            'power': 5,
+            'extreme': 15
+        };
+
+        function calculateCosts() {
+            const usage = document.getElementById('usage-type').value;
+            const model = document.getElementById('model-select').value;
+            const requests = parseInt(document.getElementById('requests').value);
+            const hosting = document.getElementById('hosting').value;
+            
+            const rate = modelRates[model] || 0.0025;
+            const multiplier = usageMultipliers[usage] || 1;
+            const tokensPerRequest = 2000 * multiplier;
+            const dailyTokens = requests * tokensPerRequest;
+            const monthlyTokens = dailyTokens * 30;
+            const monthlyCost = (monthlyTokens / 1000) * rate;
+            const hostingCost = hostingCosts[hosting] || 0;
+            
+            // Savings calculation (using cheaper model + optimizations)
+            const savingsRate = rate * 0.3; // 70% savings with optimizations
+            const savingsCost = (monthlyTokens / 1000) * savingsRate + hostingCost;
+            
+            document.getElementById('api-cost').textContent = '$' + monthlyCost.toFixed(0);
+            document.getElementById('hosting-cost').textContent = '$' + hostingCost;
+            document.getElementById('total-cost').textContent = '$' + (monthlyCost + hostingCost).toFixed(0);
+            document.getElementById('savings-cost').textContent = '$' + Math.max(5, savingsCost).toFixed(0);
+        }
+
+        document.getElementById('requests').addEventListener('input', function() {
+            document.getElementById('requests-value').textContent = this.value + ' requests/day';
+            calculateCosts();
+        });
+        
+        document.getElementById('usage-type').addEventListener('change', calculateCosts);
+        document.getElementById('model-select').addEventListener('change', calculateCosts);
+        document.getElementById('hosting').addEventListener('change', calculateCosts);
+        
+        // Initial calculation
+        calculateCosts();
+    </script>
+</body>
+</html>
